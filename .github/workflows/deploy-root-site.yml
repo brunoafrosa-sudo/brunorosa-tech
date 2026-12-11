@@ -1,0 +1,39 @@
+name: Deploy Site Raiz (Bruno Rosa)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'foto-bruno.png'
+      - 'logo.png'
+      - 'logo-arredondada.png'
+      - 'og-image.jpg'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - '.github/workflows/deploy-root-site.yml'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Prepare site files
+        run: |
+          mkdir -p _deploy
+          cp index.html foto-bruno.png logo.png logo-arredondada.png og-image.jpg robots.txt sitemap.xml _deploy/
+
+      - name: Deploy via FTP to Hostinger
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          # Envia apenas os arquivos do site pessoal (raiz do domínio)
+          local-dir: ./_deploy/
+          # Raiz do domínio brunorosa.tech
+          server-dir: /domains/brunorosa.tech/public_html/
