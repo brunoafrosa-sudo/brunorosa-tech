@@ -6,10 +6,6 @@ on:
       - main
     paths:
       - 'index.html'
-      - 'foto-bruno.png'
-      - 'logo.png'
-      - 'logo-arredondada.png'
-      - 'og-image.jpg'
       - 'robots.txt'
       - 'sitemap.xml'
       - '.github/workflows/deploy-root-site.yml'
@@ -25,7 +21,10 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir -p _deploy
-          cp index.html foto-bruno.png logo.png logo-arredondada.png og-image.jpg robots.txt sitemap.xml _deploy/
+          # Apenas arquivos de texto: as imagens (foto-bruno.png, logo*.png, og-image.jpg)
+          # já estão publicadas manualmente e não mudam com frequência; arquivos binários
+          # grandes vêm sofrendo ECONNRESET no FTP passivo a partir do runner do GitHub.
+          cp index.html robots.txt sitemap.xml _deploy/
 
       - name: Deploy via FTP to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
