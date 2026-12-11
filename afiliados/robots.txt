@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# A imagem OG precisa ser rastreável: os crawlers de preview
+# (facebookexternalhit, LinkedInBot) respeitam este arquivo.
+Allow: /og-radar-de-ofertas-br.jpg
+
+# Sitemap
+Sitemap: https://radardeofertasbr.brunorosa.tech/sitemap.xml
