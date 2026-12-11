@@ -3,3 +3,8 @@
 !.env.example
 node_modules/
 .claude/
+
+# fotos de produto temporarias (fluxo de postagem no WhatsApp) — nao usadas pelo site
+*.jpg
+*.png
+!og-radar-de-ofertas-br.jpg
