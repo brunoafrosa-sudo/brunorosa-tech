@@ -16,15 +16,22 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v3
 
+      - name: Prepare site files
+        run: |
+          mkdir -p _deploy
+          # Apenas arquivos de texto: as imagens em assets/ já estão publicadas
+          # manualmente e não mudam com frequência; arquivos binários vêm sofrendo
+          # ECONNRESET no FTP passivo a partir do runner do GitHub (mesmo problema
+          # do workflow do site raiz).
+          cp elis-psicologa/index.html elis-psicologa/style.css elis-psicologa/script.js \
+             elis-psicologa/robots.txt elis-psicologa/sitemap.xml elis-psicologa/_headers \
+             elis-psicologa/.htaccess _deploy/
+
       - name: Deploy via FTP to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./elis-psicologa/
+          local-dir: ./_deploy/
           server-dir: /domains/brunorosa.tech/public_html/elis-psicologa/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/vercel.json
