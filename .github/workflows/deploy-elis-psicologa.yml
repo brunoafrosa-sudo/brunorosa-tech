@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'elis-psicologa/**'
+  workflow_dispatch: {}
 
 jobs:
   deploy:
