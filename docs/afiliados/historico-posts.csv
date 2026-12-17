@@ -1,0 +1,15 @@
+# Historico usado pela lista diaria (.github/scripts/ml_candidatos.py). Separador ';'. Linhas com # sao ignoradas.
+# tipo   = esgotada | encerrada | post
+# palavra= expressao regular buscada (sem diferenciar maiuscula) no nome e no dominio do produto
+# data   = AAAA-MM-DD (so para tipo post; vale por 30 dias)   preco = valor pago no post anterior, em reais
+# Regra do projeto: repetir e permitido, mas NUNCA republicar o mesmo produto por preco PIOR.
+tipo;palavra;data;preco;obs
+esgotada;cueca|BOXERS?|UNDERWEAR;;;subcategoria esgotada por repeticao (project file)
+esgotada;mouse|MOUSES?;;;subcategoria esgotada por repeticao (project file)
+esgotada;pote.*herm|FOOD_STORAGE;;;subcategoria esgotada por repeticao (project file)
+esgotada;legging|LEGGINGS;;;subcategoria esgotada por repeticao (project file)
+encerrada;vinil|MUSIC_ALBUMS;;;frente encerrada: desconto maximo 5%
+encerrada;viol[aã]o|guitarra|MUSICAL_INSTRUMENT;;;frente encerrada: piso de preco alto
+encerrada;tapete automotivo|CAR_FLOOR_MATS;;;frente encerrada: ancora fabricada
+encerrada;capa de banco|SEAT_COVERS;;;frente encerrada: ancora fabricada
+encerrada;personalizad;;;frente encerrada: sob encomenda
