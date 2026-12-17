@@ -49,19 +49,19 @@ jobs:
         env:
           TERMO: ${{ inputs.termo }}
         run: |
-          set -uo pipefail
+          set -u
           api() { curl -sS -o out.json -w '%{http_code}' -H "Authorization: Bearer $ML_TOKEN" "$@"; }
-          show() { jq -c "$1" out.json 2>/dev/null | head -c 600; echo; }
+          show() { jq -c "$1" out.json 2>&1 | head -c 700 || true; echo; }
 
           echo "== /sites/MLB/search?category=MLB1051 =="
           echo "HTTP $(api 'https://api.mercadolibre.com/sites/MLB/search?category=MLB1051&limit=3')"; show '{error,message}'
           echo "== /products/search =="
-          echo "HTTP $(api -G --data-urlencode 'status=active' --data-urlencode 'site_id=MLB' --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/products/search)"; show '.results[:3]? // {error,message}'
+          echo "HTTP $(api -G --data-urlencode 'status=active' --data-urlencode 'site_id=MLB' --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/products/search)"; show 'if type=="object" then (.results[:3]? // {error,message}) else . end'
           echo "== /highlights/MLB/category/MLB1051 =="
-          code=$(api https://api.mercadolibre.com/highlights/MLB/category/MLB1051); echo "HTTP $code"; show '.content[:3]? // {error,message}'
+          code=$(api https://api.mercadolibre.com/highlights/MLB/category/MLB1051); echo "HTTP $code"; show 'if type=="object" then (.content[:3]? // {error,message}) else . end'
           item=$(jq -r '.content[]? | select(.type=="ITEM") | .id' out.json | head -1)
           echo "== /trends/MLB/MLB1051 =="
-          echo "HTTP $(api https://api.mercadolibre.com/trends/MLB/MLB1051)"; show '.[:3]? // {error,message}'
+          echo "HTTP $(api https://api.mercadolibre.com/trends/MLB/MLB1051)"; show 'if type=="array" then .[:3] else {error,message} end'
           echo "== /items/{id} (${item:-nenhum}) =="
           if [ -n "$item" ]; then
             echo "HTTP $(api "https://api.mercadolibre.com/items/$item")"
