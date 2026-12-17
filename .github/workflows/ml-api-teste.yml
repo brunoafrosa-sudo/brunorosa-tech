@@ -45,34 +45,26 @@ jobs:
           echo "ML_TOKEN=$token" >> "$GITHUB_ENV"
           rm -f resp.json
 
-      - name: Testar busca, item e tendencias
+      - name: Explorar endpoints alternativos
         env:
           TERMO: ${{ inputs.termo }}
         run: |
           set -uo pipefail
           api() { curl -sS -o out.json -w '%{http_code}' -H "Authorization: Bearer $ML_TOKEN" "$@"; }
+          show() { jq -c "$1" out.json 2>/dev/null | head -c 600; echo; }
 
-          echo "== /sites/MLB/search =="
-          code=$(api -G --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/sites/MLB/search)
-          echo "HTTP $code"
-          if [ "$code" = "200" ]; then
-            jq -r '.results[] | "\(.id) | R$ \(.price) | vendidos: \(.sold_quantity // "?") | \(.title)"' out.json
-            item=$(jq -r '.results[0].id' out.json)
-          else
-            jq '{error, message, status}' out.json || true; item=""
-          fi
-
-          echo "== /items/{id} =="
+          echo "== /sites/MLB/search?category=MLB1051 =="
+          echo "HTTP $(api 'https://api.mercadolibre.com/sites/MLB/search?category=MLB1051&limit=3')"; show '{error,message}'
+          echo "== /products/search =="
+          echo "HTTP $(api -G --data-urlencode 'status=active' --data-urlencode 'site_id=MLB' --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/products/search)"; show '.results[:3]? // {error,message}'
+          echo "== /highlights/MLB/category/MLB1051 =="
+          code=$(api https://api.mercadolibre.com/highlights/MLB/category/MLB1051); echo "HTTP $code"; show '.content[:3]? // {error,message}'
+          item=$(jq -r '.content[]? | select(.type=="ITEM") | .id' out.json | head -1)
+          echo "== /trends/MLB/MLB1051 =="
+          echo "HTTP $(api https://api.mercadolibre.com/trends/MLB/MLB1051)"; show '.[:3]? // {error,message}'
+          echo "== /items/{id} (${item:-nenhum}) =="
           if [ -n "$item" ]; then
-            code=$(api "https://api.mercadolibre.com/items/$item")
-            echo "HTTP $code ($item)"
-            [ "$code" = "200" ] && jq '{id, price, original_price, condition, sold_quantity, shipping: .shipping.free_shipping, permalink}' out.json || jq '{error, message, status}' out.json
-          else
-            echo "pulado (sem item da busca)"
+            echo "HTTP $(api "https://api.mercadolibre.com/items/$item")"
+            show '{id,price,original_price,condition,sold_quantity,free:.shipping.free_shipping,permalink,error,message}'
           fi
-
-          echo "== /trends/MLB =="
-          code=$(api https://api.mercadolibre.com/trends/MLB)
-          echo "HTTP $code"
-          [ "$code" = "200" ] && jq -r '.[:5][] | .keyword' out.json || jq '{error, message, status}' out.json
           rm -f out.json
