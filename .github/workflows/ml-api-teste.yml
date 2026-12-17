@@ -1,78 +1,66 @@
-name: Teste API Mercado Livre (Radar de Ofertas BR)
+name: Candidatos de ofertas (Radar de Ofertas BR)
 
-# Teste manual (Actions > Run workflow). Nao roda sozinho e nao publica nada.
-# Usa os secrets ML_CLIENT_ID e ML_CLIENT_SECRET. O token nunca e impresso.
+# Gera uma lista de CANDIDATOS (tendencias + mais vendidos por categoria) via API do ML.
+# NAO decide oferta: preco, frete, reputacao e conformidade continuam sendo checados na pagina do anuncio.
+# Execucao manual por enquanto (a execucao diaria so e ligada depois que o Bruno aprovar a lista de teste).
 on:
   workflow_dispatch:
     inputs:
-      termo:
-        description: 'Termo de busca para o teste'
+      por_categoria:
+        description: 'Quantos mais vendidos por categoria'
         required: false
-        default: 'fone bluetooth'
+        default: '5'
 
 permissions:
   contents: read
 
 jobs:
-  teste-api:
+  candidatos:
     runs-on: ubuntu-latest
     steps:
-      - name: Obter token (client credentials, parametros no corpo)
+      - name: Gerar lista
         env:
           ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          N: ${{ inputs.por_categoria }}
         run: |
-          set -euo pipefail
-          if [ -z "$ML_CLIENT_ID" ] || [ -z "$ML_CLIENT_SECRET" ]; then
-            echo "Secrets ML_CLIENT_ID/ML_CLIENT_SECRET ausentes." >&2; exit 1
-          fi
-          code=$(curl -sS -o resp.json -w '%{http_code}' -X POST \
-            -H 'accept: application/json' \
-            -H 'content-type: application/x-www-form-urlencoded' \
+          set -u
+          resp=$(curl -sS -X POST -H 'content-type: application/x-www-form-urlencoded' \
             --data-urlencode 'grant_type=client_credentials' \
             --data-urlencode "client_id=$ML_CLIENT_ID" \
             --data-urlencode "client_secret=$ML_CLIENT_SECRET" \
             https://api.mercadolibre.com/oauth/token)
-          echo "POST /oauth/token -> HTTP $code"
-          if [ "$code" != "200" ]; then
-            # Mostra so campos de erro, nunca o corpo inteiro
-            jq '{error, message, status}' resp.json || true
-            rm -f resp.json; exit 1
-          fi
-          token=$(jq -r '.access_token' resp.json)
-          echo "::add-mask::$token"
-          echo "token_type=$(jq -r '.token_type' resp.json) expires_in=$(jq -r '.expires_in' resp.json)s scope=$(jq -r '.scope // "-"' resp.json)"
-          echo "ML_TOKEN=$token" >> "$GITHUB_ENV"
-          rm -f resp.json
+          TOKEN=$(echo "$resp" | jq -r '.access_token // empty')
+          [ -z "$TOKEN" ] && { echo "Falha ao obter token"; exit 1; }
+          echo "::add-mask::$TOKEN"
+          get() { curl -sS -H "Authorization: Bearer $TOKEN" "$1"; }
 
-      - name: Testar busca, item e tendencias
-        env:
-          TERMO: ${{ inputs.termo }}
-        run: |
-          set -uo pipefail
-          api() { curl -sS -o out.json -w '%{http_code}' -H "Authorization: Bearer $ML_TOKEN" "$@"; }
+          OUT=candidatos.md
+          {
+            echo "# Candidatos ML - $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+            echo
+            echo "_Somente sugestoes. Validar passo 0, preco, frete e reputacao na pagina do anuncio._"
+            echo
+            echo "## Tendencias (geral)"
+            get https://api.mercadolibre.com/trends/MLB | jq -r 'if type=="array" then .[:15][] | "- " + .keyword else "- (indisponivel)" end'
+          } > $OUT
 
-          echo "== /sites/MLB/search =="
-          code=$(api -G --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/sites/MLB/search)
-          echo "HTTP $code"
-          if [ "$code" = "200" ]; then
-            jq -r '.results[] | "\(.id) | R$ \(.price) | vendidos: \(.sold_quantity // "?") | \(.title)"' out.json
-            item=$(jq -r '.results[0].id' out.json)
-          else
-            jq '{error, message, status}' out.json || true; item=""
-          fi
+          # Categorias de topo, sem as proibidas no ML (veiculos, imoveis, servicos)
+          cats=$(get https://api.mercadolibre.com/sites/MLB/categories)
+          echo "$cats" | jq -c 'if type=="array" then . else [] end' > cats.json
+          echo "Categorias de topo: $(jq 'length' cats.json)"
+          jq -r '.[] | "\(.id) \(.name)"' cats.json | tee -a /dev/stderr >/dev/null
+          jq -r '.[] | select(.name | test("Ve[ií]culos|Im[oó]veis|Servi[cç]os|Carros|Agro|Ingressos|Outras"; "i") | not) | "\(.id)|\(.name)"' cats.json > cats_ok.txt
 
-          echo "== /items/{id} =="
-          if [ -n "$item" ]; then
-            code=$(api "https://api.mercadolibre.com/items/$item")
-            echo "HTTP $code ($item)"
-            [ "$code" = "200" ] && jq '{id, price, original_price, condition, sold_quantity, shipping: .shipping.free_shipping, permalink}' out.json || jq '{error, message, status}' out.json
-          else
-            echo "pulado (sem item da busca)"
-          fi
-
-          echo "== /trends/MLB =="
-          code=$(api https://api.mercadolibre.com/trends/MLB)
-          echo "HTTP $code"
-          [ "$code" = "200" ] && jq -r '.[:5][] | .keyword' out.json || jq '{error, message, status}' out.json
-          rm -f out.json
+          while IFS='|' read -r cid cname; do
+            echo >> $OUT; echo "## $cname ($cid)" >> $OUT
+            hl=$(get "https://api.mercadolibre.com/highlights/MLB/category/$cid")
+            ids=$(echo "$hl" | jq -r --argjson n "$N" 'if type=="object" and .content then .content[:$n][] | select(.type=="PRODUCT") | .id else empty end')
+            [ -z "$ids" ] && { echo "- (sem mais vendidos)" >> $OUT; continue; }
+            for id in $ids; do
+              get "https://api.mercadolibre.com/products/$id" | jq -r --arg id "$id" '"- [\(.domain_id // "?")] \(.name // "?") (\($id))"' >> $OUT
+            done
+          done < cats_ok.txt
+          rm -f cats.json cats_ok.txt
+          cat $OUT >> "$GITHUB_STEP_SUMMARY"
+          echo "=== INICIO candidatos.md ==="; cat $OUT; echo "=== FIM ==="
