@@ -45,26 +45,23 @@ jobs:
           echo "ML_TOKEN=$token" >> "$GITHUB_ENV"
           rm -f resp.json
 
-      - name: Explorar endpoints alternativos
-        env:
-          TERMO: ${{ inputs.termo }}
+      - name: Explorar produtos e itens
         run: |
           set -u
           api() { curl -sS -o out.json -w '%{http_code}' -H "Authorization: Bearer $ML_TOKEN" "$@"; }
-          show() { jq -c "$1" out.json 2>&1 | head -c 700 || true; echo; }
-
-          echo "== /sites/MLB/search?category=MLB1051 =="
-          echo "HTTP $(api 'https://api.mercadolibre.com/sites/MLB/search?category=MLB1051&limit=3')"; show '{error,message}'
-          echo "== /products/search =="
-          echo "HTTP $(api -G --data-urlencode 'status=active' --data-urlencode 'site_id=MLB' --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/products/search)"; show 'if type=="object" then (.results[:3]? // {error,message}) else . end'
-          echo "== /highlights/MLB/category/MLB1051 =="
-          code=$(api https://api.mercadolibre.com/highlights/MLB/category/MLB1051); echo "HTTP $code"; show 'if type=="object" then (.content[:3]? // {error,message}) else . end'
-          item=$(jq -r '.content[]? | select(.type=="ITEM") | .id' out.json | head -1)
-          echo "== /trends/MLB/MLB1051 =="
-          echo "HTTP $(api https://api.mercadolibre.com/trends/MLB/MLB1051)"; show 'if type=="array" then .[:3] else {error,message} end'
-          echo "== /items/{id} (${item:-nenhum}) =="
+          show() { jq -c "$1" out.json 2>&1 | head -c 900 || true; echo; }
+          P=MLB54982411
+          echo "== /products/$P =="
+          echo "HTTP $(api https://api.mercadolibre.com/products/$P)"; show '{id,name,domain_id,status,buy_box_winner:(.buy_box_winner|{item_id,price,original_price,shipping,seller_id,condition}?),permalink}'
+          echo "== /products/$P/items =="
+          code=$(api https://api.mercadolibre.com/products/$P/items); echo "HTTP $code"; show 'if type=="object" then (.results[:2]? // {error,message}) else . end'
+          item=$(jq -r '.results[0].item_id // empty' out.json 2>/dev/null)
+          echo "== /items/${item:-nenhum} =="
           if [ -n "$item" ]; then
-            echo "HTTP $(api "https://api.mercadolibre.com/items/$item")"
-            show '{id,price,original_price,condition,sold_quantity,free:.shipping.free_shipping,permalink,error,message}'
+            echo "HTTP $(api https://api.mercadolibre.com/items/$item)"
+            show '{id,title,price,original_price,condition,sold_quantity,free:.shipping.free_shipping,seller_id,permalink,error,message}'
+            echo "== /users/{seller} reputacao =="
+            sid=$(jq -r '.seller_id' out.json)
+            echo "HTTP $(api https://api.mercadolibre.com/users/$sid)"; show '{nickname,power:.seller_reputation.power_seller_status,level:.seller_reputation.level_id,tx:.seller_reputation.transactions.completed}'
           fi
           rm -f out.json
