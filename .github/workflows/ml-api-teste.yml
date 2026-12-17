@@ -1,0 +1,78 @@
+name: Teste API Mercado Livre (Radar de Ofertas BR)
+
+# Teste manual (Actions > Run workflow). Nao roda sozinho e nao publica nada.
+# Usa os secrets ML_CLIENT_ID e ML_CLIENT_SECRET. O token nunca e impresso.
+on:
+  workflow_dispatch:
+    inputs:
+      termo:
+        description: 'Termo de busca para o teste'
+        required: false
+        default: 'fone bluetooth'
+
+permissions:
+  contents: read
+
+jobs:
+  teste-api:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter token (client credentials, parametros no corpo)
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+        run: |
+          set -euo pipefail
+          if [ -z "$ML_CLIENT_ID" ] || [ -z "$ML_CLIENT_SECRET" ]; then
+            echo "Secrets ML_CLIENT_ID/ML_CLIENT_SECRET ausentes." >&2; exit 1
+          fi
+          code=$(curl -sS -o resp.json -w '%{http_code}' -X POST \
+            -H 'accept: application/json' \
+            -H 'content-type: application/x-www-form-urlencoded' \
+            --data-urlencode 'grant_type=client_credentials' \
+            --data-urlencode "client_id=$ML_CLIENT_ID" \
+            --data-urlencode "client_secret=$ML_CLIENT_SECRET" \
+            https://api.mercadolibre.com/oauth/token)
+          echo "POST /oauth/token -> HTTP $code"
+          if [ "$code" != "200" ]; then
+            # Mostra so campos de erro, nunca o corpo inteiro
+            jq '{error, message, status}' resp.json || true
+            rm -f resp.json; exit 1
+          fi
+          token=$(jq -r '.access_token' resp.json)
+          echo "::add-mask::$token"
+          echo "token_type=$(jq -r '.token_type' resp.json) expires_in=$(jq -r '.expires_in' resp.json)s scope=$(jq -r '.scope // "-"' resp.json)"
+          echo "ML_TOKEN=$token" >> "$GITHUB_ENV"
+          rm -f resp.json
+
+      - name: Testar busca, item e tendencias
+        env:
+          TERMO: ${{ inputs.termo }}
+        run: |
+          set -uo pipefail
+          api() { curl -sS -o out.json -w '%{http_code}' -H "Authorization: Bearer $ML_TOKEN" "$@"; }
+
+          echo "== /sites/MLB/search =="
+          code=$(api -G --data-urlencode "q=$TERMO" --data-urlencode 'limit=3' https://api.mercadolibre.com/sites/MLB/search)
+          echo "HTTP $code"
+          if [ "$code" = "200" ]; then
+            jq -r '.results[] | "\(.id) | R$ \(.price) | vendidos: \(.sold_quantity // "?") | \(.title)"' out.json
+            item=$(jq -r '.results[0].id' out.json)
+          else
+            jq '{error, message, status}' out.json || true; item=""
+          fi
+
+          echo "== /items/{id} =="
+          if [ -n "$item" ]; then
+            code=$(api "https://api.mercadolibre.com/items/$item")
+            echo "HTTP $code ($item)"
+            [ "$code" = "200" ] && jq '{id, price, original_price, condition, sold_quantity, shipping: .shipping.free_shipping, permalink}' out.json || jq '{error, message, status}' out.json
+          else
+            echo "pulado (sem item da busca)"
+          fi
+
+          echo "== /trends/MLB =="
+          code=$(api https://api.mercadolibre.com/trends/MLB)
+          echo "HTTP $code"
+          [ "$code" = "200" ] && jq -r '.[:5][] | .keyword' out.json || jq '{error, message, status}' out.json
+          rm -f out.json
