@@ -2,8 +2,10 @@ name: Candidatos de ofertas (Radar de Ofertas BR)
 
 # Gera uma lista de CANDIDATOS (tendencias + mais vendidos por categoria) via API do ML.
 # NAO decide oferta: preco, frete, reputacao e conformidade continuam sendo checados na pagina do anuncio.
-# Execucao manual por enquanto (a execucao diaria so e ligada depois que o Bruno aprovar a lista de teste).
+# Roda todo dia as 7h (Brasilia = 10:00 UTC) e tambem manualmente.
 on:
+  schedule:
+    - cron: '0 10 * * *'
   workflow_dispatch:
     inputs:
       por_categoria:
@@ -22,7 +24,7 @@ jobs:
         env:
           ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
-          N: ${{ inputs.por_categoria }}
+          N: ${{ inputs.por_categoria || '5' }}
         run: |
           set -u
           resp=$(curl -sS -X POST -H 'content-type: application/x-www-form-urlencoded' \
@@ -50,7 +52,7 @@ jobs:
           echo "$cats" | jq -c 'if type=="array" then . else [] end' > cats.json
           echo "Categorias de topo: $(jq 'length' cats.json)"
           jq -r '.[] | "\(.id) \(.name)"' cats.json | tee -a /dev/stderr >/dev/null
-          jq -r '.[] | select(.name | test("Ve[ií]culos|Im[oó]veis|Servi[cç]os|Carros|Agro|Ingressos|Outras"; "i") | not) | "\(.id)|\(.name)"' cats.json > cats_ok.txt
+          jq -r '.[] | select(.name | test("Ve[ií]culos|Im[oó]veis|Servi[cç]os|Carros"; "i") | not) | "\(.id)|\(.name)"' cats.json > cats_ok.txt
 
           while IFS='|' read -r cid cname; do
             echo >> $OUT; echo "## $cname ($cid)" >> $OUT
@@ -67,3 +69,10 @@ jobs:
           rm -f cats.json cats_ok.txt
           cat $OUT >> "$GITHUB_STEP_SUMMARY"
           echo "=== INICIO candidatos.md ==="; cat $OUT; echo "=== FIM ==="
+
+      - name: Guardar lista como artefato
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidatos
+          path: candidatos.md
+          retention-days: 14
