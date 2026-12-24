@@ -1,4 +1,4 @@
-# Candidatos ML - 23/12/2026
+# Candidatos ML - 24/12/2026
 
 _Somente sugestoes. Validar passo 0, preco, frete, reputacao e foto na pagina do anuncio._
 _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas ficam em prioridade baixa._
@@ -32,18 +32,18 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-COOKING_OILS] Azeite de Oliva Extra Virgem O-live & Co 450ml (MLB26643973)
 - reserva: [MLB-WHISKEYS] Whisky Old Parr 12 anos 1L (MLB17384401)
 - reserva: [MLB-PANETTONES] Chocottone Bauducco Com Gotas De Chocolate 400g (MLB56690693)
-- reserva: [MLB-PANETTONES] Panettone Chocotone Gotas De Chocolate Lindt 390g (MLB43798068)
+- reserva: [MLB-CANDIES] Trident Chiclete Sabor Herbal Sem Açucar 21 unidades de 8g (MLB19533702)
 
 ## Animais (MLB1071)
 - **sugerido**: [MLB-DOG_POTTY_PADS] Tapete Higiênico para Cachorro 50 Unidades 60x55cm com Gel Absorvente Fralda Manta Pet Cão Com Fitas Adesivas Anti Odor Atrativo Canino borda absorvente (MLB28131416)
-- **sugerido**: [MLB-CATS_LITTER] Areia Higiênica Fina Biodegradável Para Gatos Kadi 4kg (MLB51858893)
-- reserva: [MLB-DOG_POTTY_PADS] Tapete Higiênico Para Cachorro Descartável Alta Absorção 60x60 60 Unidades Secagem Rápida Cão Proteção Piso (MLB67818618)
+- **sugerido**: [MLB-DOG_POTTY_PADS] Tapete Higiênico Para Cachorro Descartável Alta Absorção 60x60 60 Unidades Secagem Rápida Cão Proteção Piso (MLB67818618)
+- reserva: [MLB-CATS_LITTER] Areia Higiênica Fina Biodegradável Para Gatos Kadi 4kg (MLB51858893)
 - reserva: [MLB-DOG_POTTY_PADS] Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato (MLB45250759)
 
 ## Antiguidades e Coleções (MLB1367)
 - **sugerido**: [MLB-FANS] Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A (MLB64641216)
-- **sugerido**: [MLB-BLENDERS] Liquidificador Portátil 700w C/ 2 Jarras To Go Blender Oster (MLB44163075)
-- reserva: [MLB-FANS] Ventilador de Teto Ventex Valen LED com 3 Pás de MDF Mogno Estrutura Branco 1.1m de Diâmetro (MLB17417856)
+- **sugerido**: [MLB-FANS] Ventilador de Teto Ventex Valen LED com 3 Pás de MDF Mogno Estrutura Branco 1.1m de Diâmetro (MLB17417856)
+- reserva: [MLB-BLENDERS] Liquidificador Portátil 700w C/ 2 Jarras To Go Blender Oster (MLB44163075)
 - reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador de Pó Vertical Electrolux 1450W STK15 com Fio Portátil de Mão 2 em 1 e 1,6 Litros de capacidade com Filtro Hepa Cinza-escuro (MLB18238727)
 - reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Wap Carpet Cleaner Pro 25 Extratora De Carpetes E Estofados (MLB63018082)
 
@@ -59,7 +59,7 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-WET_BABY_WIPES] Huggies Lenços Umedecidos Higiene Superior Limpam 2x Mais 48 Un (MLB17775080)
 - reserva: [MLB-KITCHEN_PAPER_TOWELS] Papel Toalha Absoluto Multiuso 360 Folhas Com 3 Unidades (MLB42818400)
 - reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Huggies Fralda Descartável Máxima Proteção XG - 16 Un (MLB17335831)
-- reserva: [MLB-HYGIENIC_WET_WIPES] Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un (MLB18392841)
+- reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Fraldas Pampers Pampers Premium Care Pants XGG x 24 unidades (MLB16010233)
 
 ## Beleza e Cuidado Pessoal (MLB1246)
 - **sugerido**: [MLB-FACIAL_SKIN_CARE_PRODUCTS] Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml (MLB24326256)
@@ -98,22 +98,22 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-CELLPHONES] Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul (MLB54982411)
 - **sugerido**: [MLB-CELLPHONES] Smartphone Moto g06 4G Tela 6,9 256GB Câmera 50MP Motorola (MLB55762050)
 - reserva: [MLB-CELLPHONES] Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 5200 Mah Tela 6.9 - Bege (MLB55762063)
-- reserva: [MLB-CELLPHONES] Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto (MLB54961556)
 - reserva: [MLB-CELLPHONES] Smartphone Motorola Moto G17 4g - 128gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela Fhd+ 60hz, Bateria 5200 Mah - Azul (MLB65041642)
+- reserva: [MLB-CELLPHONES] Celular Smartphone Samsung A07 4G Dual Chip 256GB 8GB Ram Preto (MLB54961556)
 
 ## Construção (MLB1500)
 - **sugerido**: [MLB-ELECTRIC_SHOWER_HEADS] Ducha Eletrônica Lorenzetti Loren Shower Ultra 7500w 220v Branco (MLB19590092)
 - **sugerido**: [MLB-POWER_STRIPS] Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 2 Metros (MLB48482467)
 - reserva: [MLB-POWER_STRIPS] Extensão Elétrica 5 Metros Preta Filtro De Linha 3 Tomadas Energia Bivolt Tripolar Compacta Bestcon (MLB59099596)
 - reserva: [MLB-POWER_STRIPS] Extensão Elétrica 3 Metros com 3 Tomada Bivolt Branco Bestcon (MLB61671883)
-- reserva: [MLB-ELECTRIC_SHOWER_HEADS] Chuveiro Elétrico Intense Fame Eletrônica 7800W Branco Ajuste de Temperatura (MLB37882219)
+- reserva: [MLB-LATEX_ENAMEL_AND_ACRYLIC_PAINTS] Tinta Acrílica Coral Branco-gelo 18L Fosco Antimofo Interior (MLB27915414)
 
 ## Eletrodomésticos (MLB5726)
 - **sugerido**: [MLB-BLENDERS] Liquidificador Turbo Power Mondial 550W - L-99 FB (MLB15578948)
 - **sugerido**: [MLB-WATER_PURIFIER_FILTERS_REPLACEMENTS] Kit 2 Refil De Água Acqua Pure Electrolux Pe12a Pe12b Pe12g Pc01x, Cor Cinza (MLB27080589)
 - reserva: [MLB-FANS] Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás (MLB18932156)
-- reserva: [MLB-PORTABLE_EVAPORATIVE_AIR_COOLERS] Climatizador De Ar Ventisol Clin 16 5 Em 1 130W Com Gelo Reservatório 16L Filtro Colmeia E Oscilação Automática (MLB26208174)
 - reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza (MLB21672188)
+- reserva: [MLB-FANS] Ventilador de Mesa 40cm Super Power Mondial Preto - VSP-40-B (MLB18623660)
 
 ## Eletrônicos, Áudio e Vídeo (MLB1000)
 - **sugerido**: [MLB-HEADPHONES] Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto (MLB24028629)
@@ -138,10 +138,10 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 
 ## Festas e Lembrancinhas (MLB12404)
 - **sugerido**: [MLB-FLATWARE_KITS] Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina (MLB35092029)
-- **sugerido**: [MLB-DRINKING_GLASSES] Kit 24 Copos Long Drink Vidro 300ml FMsp Oca Nadir Figueiredo (MLB22666471)
-- reserva: [MLB-BALLOONS] 5 UnidadesBubbIe 24 PoIegadas 60cm Transparente Top! Liso (MLB22500854)
+- **sugerido**: [MLB-BALLOONS] 5 UnidadesBubbIe 24 PoIegadas 60cm Transparente Top! Liso (MLB22500854)
 - reserva: [MLB-FLATWARE_KITS] Faqueiro Tramontina Búzios cem Aço Inox com Detalhe 24 Peças (MLB29913761)
-- reserva: [MLB-KITCHEN_BOWLS] Electrolux Kit 3 Bowls Tigelas de Aço Inox com Tampa Plástica, 1,4L, 2L e 2,6L (MLB25125996)
+- reserva: [MLB-DRINKING_GLASSES] Kit 24 Copos Long Drink Vidro 300ml FMsp Oca Nadir Figueiredo (MLB22666471)
+- reserva: [MLB-PARTY_DECORATIVE_BACKDROPS] Kit Decoração Ano Novo Réveillon Balão Feliz 2027 Prata C/ 2 Cortinas Metalizadas + 20 Balões Sortidos + Toalha Mesa (MLB80565686)
 
 ## Games (MLB1144)
 - **sugerido**: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto (MLB18010993)
@@ -155,8 +155,8 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - reserva: [MLB-SURGICAL_AND_INDUSTRIAL_MASKS] Máscara Descartável Elástico 50 Unidades Polipropileno Medix (MLB22675169)
 
 ## Informática (MLB1648)
-- **sugerido**: [MLB-3D_PRINTER_FILAMENTS] Filamento 3D Petg Branco Premium Resistente Impressora 3D Master Print 1,75mm - 1kg (MLB21278806)
 - **sugerido**: [MLB-3D_PRINTER_FILAMENTS] Filamento PLA Voolt3D High Speed Premium de 1.75mm e 1kg Verde Velvet (MLB23487120)
+- **sugerido**: [MLB-3D_PRINTER_FILAMENTS] Filamento 3D Petg Branco Premium Resistente Impressora 3D Master Print 1,75mm - 1kg (MLB21278806)
 - reserva: [MLB-HEADPHONES] Samsung Galaxy Buds Core branco (MLB52039200)
 - reserva: [MLB-HEADPHONES] Fone de Ouvido Bluetooth Dapon H02D,Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fone, Carregamento Tipo-C Preto (MLB24117280)
 
@@ -164,24 +164,24 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - (sem candidatos)
 
 ## Instrumentos Musicais (MLB1182)
-- **sugerido**: [MLB-SPEAKERS] Caixa de Som Bluetooth Portátil - JBL Boombox 4 - JBL Pro Sound, AI Sound Boost, 210W RMS, até 34h de Bateria, Bass Boost, IP68, Auracast e USB-C Lossless - Preta (MLB53924359)
 - **sugerido**: [MLB-MICROPHONES] Microfone Sem Fio Duplo UHF Profissional Recarregável Dinamico Led anti-ruido - Crowley (MLB80707679)
+- **sugerido**: [MLB-SPEAKERS] Caixa de Som Bluetooth Portátil - JBL Boombox 4 - JBL Pro Sound, AI Sound Boost, 210W RMS, até 34h de Bateria, Bass Boost, IP68, Auracast e USB-C Lossless - Preta (MLB53924359)
 - reserva: [MLB-MICROPHONES] Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller (MLB53871179)
 - reserva: [MLB-MICROPHONES] Microfone Hollyland Lark M2 Combo Usb-c, Lightning E Câmera Preto (MLB34016199)
-- prioridade baixa: [MLB-STRING_INSTRUMENT_STRINGS] Encordoamento Violão Nylon Médio Giannini Canário 5 Jogos (MLB29382305) - encerrada: frente encerrada: piso de preco alto
+- reserva: [MLB-MICROPHONES] Kit 2 Microfones Profissional Duplo Dinâmico Karaoke Igreja Palestras Com Fio Micgeek (MLB53175979)
 
 ## Joias e Relógios (MLB3937)
 - **sugerido**: [MLB-WRISTWATCHES] Relógio de pulso Casio GA-2100 com corria de resina cor vermelho - fondo bordô (MLB17822924)
 - **sugerido**: [MLB-MANUAL_SCREWDRIVERS] Jogo Chave de Fenda e Philips Profissional Imantado 12 Peças (MLB27398239)
-- reserva: [MLB-JEWELRY_STANDS_AND_CASES] Porta Joias 3 Camadas Couro Caixa De Jóias Feminina Cor Verde (MLB65974554)
 - reserva: [MLB-WRISTWATCHES] Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy (MLB76561818)
+- reserva: [MLB-JEWELRY_STANDS_AND_CASES] Porta Joias 3 Camadas Couro Caixa De Jóias Feminina Cor Verde (MLB65974554)
 - reserva: [MLB-WRISTWATCHES] Kit Relógio Colar e Brincos Ponto De Luz Dourado e Prateado Feminino Luxo Saint Germain 28mm (MLB54552549)
 
 ## Livros, Revistas e Comics (MLB1196)
 - **sugerido**: [MLB-BOOKS] Devocional Oi Deus, Sou Eu de Novo! | Deive Leonardo | Volume 2 (MLB79127064)
 - **sugerido**: [MLB-SCHOOL_AND_OFFICE_PAPERS] KIT 10 Resmas - Papel Sulfite A4 Report 500 Folhas Branco (MLB11286621)
-- reserva: [MLB-MAGAZINES] Revista Físico Dark News Revistas [revistas] Dark Lab De Brasil (MLB72129598)
 - reserva: [MLB-BOOKS] A psicologia financeira - Housel, Morgan - Harper Business - Capa Mole (MLB19320442)
+- reserva: [MLB-MAGAZINES] Revista Físico Dark News Revistas [revistas] Dark Lab De Brasil (MLB72129598)
 - reserva: [MLB-BOOKS] Livro 365 Hábitos Simples E Poderosos Paulo Houch (MLB41503075)
 
 ## Música, Filmes e Seriados (MLB1168)
