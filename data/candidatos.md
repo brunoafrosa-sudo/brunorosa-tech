@@ -1,4 +1,4 @@
-# Candidatos ML - 25/12/2026
+# Candidatos ML - 26/12/2026
 
 _Somente sugestoes. Validar passo 0, preco, frete, reputacao e foto na pagina do anuncio._
 _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas ficam em prioridade baixa._
@@ -21,15 +21,15 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - ps5
 
 ## Agro (MLB271599)
-- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - **sugerido**: [MLB-ELECTRIC_DRILLS] Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo (MLB30144703)
+- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora De Alta Pressão Kärcher Prática Black 1500 Psi 1400w 300l/h Com Aplicador De Detergente E Lança Regulável (MLB47944518)
 - reserva: [MLB-CENTRIFUGAL_AND_PERIPHERAL_PUMPS] Ferrari Motobomba periférica 1/2 hp monofásica Acquaflow (MLB16052641)
 - reserva: [MLB-GARDEN_SPRAYERS] Pulverizador Elétrico Costal Brudden SS20B 20L Cor Amarelo Com Bateria Recarregável 12V (MLB22575827)
 
 ## Alimentos e Bebidas (MLB1403)
-- **sugerido**: [MLB-GROUND_AND_WHOLE_BEANS_COFFEE] Café União Tradicional Pouch 500g (MLB34178051)
 - **sugerido**: [MLB-WHISKEYS] Whisky Old Parr 12 anos 1L (MLB17384401)
+- **sugerido**: [MLB-GROUND_AND_WHOLE_BEANS_COFFEE] Café União Tradicional Pouch 500g (MLB34178051)
 - reserva: [MLB-COOKING_OILS] Azeite de Oliva Extra Virgem O-live & Co 450ml (MLB26643973)
 - reserva: [MLB-PANETTONES] Chocottone Bauducco Com Gotas De Chocolate 400g (MLB56690693)
 - reserva: [MLB-CANDIES] Trident Chiclete Sabor Herbal Sem Açucar 21 unidades de 8g (MLB19533702)
@@ -41,32 +41,32 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - reserva: [MLB-DOG_POTTY_PADS] Tapete Higiênico Pet 50 Unidades 60x60 Descartável Cão Gato (MLB45250759)
 
 ## Antiguidades e Coleções (MLB1367)
-- **sugerido**: [MLB-FANS] Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A (MLB64641216)
 - **sugerido**: [MLB-FANS] Ventilador de Teto Ventex Valen LED com 3 Pás de MDF Mogno Estrutura Branco 1.1m de Diâmetro (MLB17417856)
+- **sugerido**: [MLB-FANS] Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A (MLB64641216)
 - reserva: [MLB-BLENDERS] Liquidificador Portátil 700w C/ 2 Jarras To Go Blender Oster (MLB44163075)
 - reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador de Pó Vertical Electrolux 1450W STK15 com Fio Portátil de Mão 2 em 1 e 1,6 Litros de capacidade com Filtro Hepa Cinza-escuro (MLB18238727)
 - reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Wap Carpet Cleaner Pro 25 Extratora De Carpetes E Estofados (MLB63018082)
 
 ## Arte, Papelaria e Armarinho (MLB1368)
 - **sugerido**: [MLB-SCHOOL_AND_OFFICE_PAPERS] KIT 10 Resmas - Papel Sulfite A4 Report 500 Folhas Branco (MLB11286621)
-- **sugerido**: [MLB-SCHOOL_AND_OFFICE_PAPERS] 4000 Etiqueta 10x15 Para Impressora Térmica C/ Serrilha Resm Cor Branco Gigantes do Bazar (MLB21794892)
-- reserva: [MLB-UTILITY_KNIVES] Estilete Vonder ES 218 Lâmina Segmentada 18 mm (MLB23873203)
+- **sugerido**: [MLB-UTILITY_KNIVES] Estilete Vonder ES 218 Lâmina Segmentada 18 mm (MLB23873203)
+- reserva: [MLB-SCHOOL_AND_OFFICE_PAPERS] 4000 Etiqueta 10x15 Para Impressora Térmica C/ Serrilha Resm Cor Branco Gigantes do Bazar (MLB21794892)
 - reserva: [MLB-PENCIL_CASES] Estojo Box Organizador Escolar Com Divisórias Multifuncional 24 Elásticos Lápis Caneta 100 Pens Masculino Feminino Decore Fácil ! Verde (MLB51764695)
-- reserva: [MLB-SCHOOL_AND_OFFICE_PAPERS] Papel Sulfite Rosa Chamex A4 75g 500 Folhas - Volta às Aulas Atividades Criativas (MLB21862338)
+- reserva: [MLB-ARTISTIC_ENAMELS] Brasilux Tinta Para Metal Anti Ferrugem 900ml Cinza Brilhante (MLB29400916)
 
 ## Bebês (MLB1384)
 - **sugerido**: [MLB-DISPOSABLE_BABY_DIAPERS] Fralda Pampers Pants Ajuste Total Tamanho XG, 82 Un (MLB69621632)
 - **sugerido**: [MLB-WET_BABY_WIPES] Huggies Lenços Umedecidos Higiene Superior Limpam 2x Mais 48 Un (MLB17775080)
 - reserva: [MLB-KITCHEN_PAPER_TOWELS] Papel Toalha Absoluto Multiuso 360 Folhas Com 3 Unidades (MLB42818400)
-- reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Fraldas Pampers Pampers Premium Care Pants XGG x 24 unidades (MLB16010233)
 - reserva: [MLB-HYGIENIC_WET_WIPES] Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un (MLB18392841)
+- reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Fraldas Pampers Pampers Premium Care Pants XGG x 24 unidades (MLB16010233)
 
 ## Beleza e Cuidado Pessoal (MLB1246)
 - **sugerido**: [MLB-FACIAL_SKIN_CARE_PRODUCTS] Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml (MLB24326256)
 - **sugerido**: [MLB-TOILET_PAPERS] Papel Higiênico Neve Supreme Folha Tripla, Kit Com 24 Rolos (MLB16084358)
-- reserva: [MLB-HAIR_CLIPPERS_ELECTRIC_SHAVERS_AND_HAIR_TRIMMERS] Aparador de Pelos Mondial Super Groom 10 BG-03 6W Bivolt — Completo (MLB24001849)
-- reserva: [MLB-TOILET_PAPERS] Papel Higiênico Folha Dupla 30m L24p22 Personal (MLB66452309)
 - reserva: [MLB-SODIUM_BICARBONATE] Percarbonato De Sódio 100% Puro | Sem Cloro, Tira Manchas e Branqueador 1kg (MLB58661685)
+- reserva: [MLB-TOILET_PAPERS] Papel Higiênico Folha Dupla 30m L24p22 Personal (MLB66452309)
+- reserva: [MLB-HAIR_CLIPPERS_ELECTRIC_SHAVERS_AND_HAIR_TRIMMERS] Philips OneBlade Aparador e Barbeador Elétrico com Pente Ajustável 5 em 1 | Raspa, Apara e Contorna | Uso Seco e Molhado | 100% À Prova d'Água | Sem Fio | Bivolt | QP1425/10 (MLB64322156)
 
 ## Brinquedos e Hobbies (MLB1132)
 - **sugerido**: [MLB-KICK_SCOOTERS] Patinete Infantil 3 Rodas Dobrável LED ATENTU Scooter (MLB25656186)
@@ -82,10 +82,10 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 
 ## Câmeras e Acessórios (MLB1039)
 - **sugerido**: [MLB-DATA_CABLES_AND_ADAPTERS] Cabo Carregador Usb-c Tipo C Turbo 60w Carga Rápida Nylon Trançado Premium 1M Resistente Compatível Samsung Xiaomi Motorola iPhone 15 16 17 18 Notebook Tablet Transferência Dados Eletric Teck (MLB73940733)
-- **sugerido**: [MLB-ANALOG_CAMERAS] Câmera Instantânea Fujifilm Instax Mini 12 Cor Azul Candy (MLB22962407)
-- reserva: [MLB-PHOTOGRAPHIC_INSTANT_FILMS] Fujifilm Filme Instantâneo Instax Mini C/ 20 Fotos (MLB29217644)
+- **sugerido**: [MLB-PHOTOGRAPHIC_INSTANT_FILMS] Fujifilm Filme Instantâneo Instax Mini C/ 20 Fotos (MLB29217644)
+- reserva: [MLB-ANALOG_CAMERAS] Câmera Instantânea Fujifilm Instax Mini 12 Cor Azul Candy (MLB22962407)
 - reserva: [MLB-PHOTOGRAPHIC_INSTANT_FILMS] Filme instantâneo Fujifilm Instax Mini Rainbow (MLB29199700)
-- reserva: [MLB-AUDIO_AND_VIDEO_CABLES_AND_ADAPTERS] Kit 10 Cabos RCA Blindados Tech One de 5m com Conectores a Ouro (MLB21478210)
+- reserva: [MLB-MEMORY_CARDS] Cartão Micro Sd 32gb 16tbw Western Digital Purple (MLB13586527)
 
 ## Casa, Móveis e Decoração (MLB1574)
 - **sugerido**: [MLB-LAUNDRY_DETERGENTS] Lava Roupas Líquido Omo Lavanderia Profissional Lavagem 7 L (MLB17001072)
@@ -110,10 +110,10 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 
 ## Eletrodomésticos (MLB5726)
 - **sugerido**: [MLB-BLENDERS] Liquidificador Turbo Power Mondial 550W - L-99 FB (MLB15578948)
-- **sugerido**: [MLB-WATER_PURIFIER_FILTERS_REPLACEMENTS] Kit 2 Refil De Água Acqua Pure Electrolux Pe12a Pe12b Pe12g Pc01x, Cor Cinza (MLB27080589)
-- reserva: [MLB-FANS] Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás (MLB18932156)
-- reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza (MLB21672188)
+- **sugerido**: [MLB-FANS] Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás (MLB18932156)
+- reserva: [MLB-WATER_PURIFIER_FILTERS_REPLACEMENTS] Kit 2 Refil De Água Acqua Pure Electrolux Pe12a Pe12b Pe12g Pc01x, Cor Cinza (MLB27080589)
 - reserva: [MLB-FANS] Ventilador de Mesa 40cm Super Power Mondial Preto - VSP-40-B (MLB18623660)
+- reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador de Pó Vertical e Portátil WAP High Speed Plus 1350W 3 em 1 (MLB22511808)
 
 ## Eletrônicos, Áudio e Vídeo (MLB1000)
 - **sugerido**: [MLB-HEADPHONES] Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto (MLB24028629)
@@ -130,29 +130,28 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - reserva: [MLB-SUPPLEMENTS] Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg (MLB6087971)
 
 ## Ferramentas (MLB263532)
-- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - **sugerido**: [MLB-ELECTRIC_SCREWDRIVERS_AND_IMPACT_WRENCHES] Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessórios E Maleta TB-21PZW The Black Tools (MLB60012839)
-- reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V (MLB53768796)
+- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V (MLB53768796)
 - reserva: [MLB-ELECTRIC_DRILLS] Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo (MLB30144703)
+- reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - reserva: [MLB-ELECTRIC_SCREWDRIVERS_AND_IMPACT_WRENCHES] Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico (MLB74159344)
 
 ## Festas e Lembrancinhas (MLB12404)
 - **sugerido**: [MLB-FLATWARE_KITS] Jogo Talheres Faqueiro Búzios Aço Inox 24 Peças Tramontina (MLB35092029)
-- **sugerido**: [MLB-BALLOONS] 5 UnidadesBubbIe 24 PoIegadas 60cm Transparente Top! Liso (MLB22500854)
+- **sugerido**: [MLB-PARTY_DECORATIVE_BACKDROPS] Kit Decoração Ano Novo Réveillon Balão Feliz 2027 Prata C/ 2 Cortinas Metalizadas + 20 Balões Sortidos + Toalha Mesa (MLB80565686)
+- reserva: [MLB-BALLOONS] 5 UnidadesBubbIe 24 PoIegadas 60cm Transparente Top! Liso (MLB22500854)
 - reserva: [MLB-DRINKING_GLASSES] Kit 24 Copos Long Drink Vidro 300ml FMsp Oca Nadir Figueiredo (MLB22666471)
 - reserva: [MLB-FLATWARE_KITS] Faqueiro Tramontina Búzios cem Aço Inox com Detalhe 24 Peças (MLB29913761)
-- reserva: [MLB-PARTY_DECORATIVE_BACKDROPS] Kit Decoração Ano Novo Réveillon Balão Feliz 2027 Prata C/ 2 Cortinas Metalizadas + 20 Balões Sortidos + Toalha Mesa (MLB80565686)
 
 ## Games (MLB1144)
-- **sugerido**: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto (MLB18010993)
 - **sugerido**: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth Celular Headset Sem Fio Com P2 Marca Redfin (MLB39960346)
-- reserva: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Sem Fio Sony Dualsense Para Playstation 5 Cor Branco (MLB33997846)
+- **sugerido**: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto (MLB18010993)
 
 ## Indústria e Comércio (MLB1499)
-- **sugerido**: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza (MLB21672188)
 - **sugerido**: [MLB-WASTE_BASKETS] Lixeira Smart Automática com Sensor Infravermelho Tampa Silenciosa Recarregável USB para Cozinha Banheiro (MLB72160006)
+- **sugerido**: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza (MLB21672188)
 - reserva: [MLB-THERMAL_REFRIGERATORS_AND_BAGS] Mochila Térmica Bolsa Termica Viagem Espaçosa Bag Comida Trabalho Bebida Com Alça Cooler Praia Passeio Azul Marmita Bebidas Grande Isotérmica Lancheira Litros Impermeável Premium Lfal (MLB69628125)
-- reserva: [MLB-COMMERCIAL_AND_EVENT_BAGS] Sacola Boca De Palhaço 40x50 50 Unidades Sacolinha P/ Lojas Cor Azul Liso (MLB75918474)
+- reserva: [MLB-CARD_PAYMENT_TERMINALS] Maquininha De Cartão Pro 3 Mercado Pago Point Amarela Vivo 4g/Wifi/Nfc (MLB50744233)
 
 ## Informática (MLB1648)
 - **sugerido**: [MLB-3D_PRINTER_FILAMENTS] Filamento PLA Voolt3D High Speed Premium de 1.75mm e 1kg Verde Velvet (MLB23487120)
@@ -167,7 +166,7 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-MICROPHONES] Microfone Sem Fio Duplo UHF Profissional Recarregável Dinamico Led anti-ruido - Crowley (MLB80707679)
 - **sugerido**: [MLB-SPEAKERS] Caixa de Som Bluetooth Portátil - JBL Boombox 4 - JBL Pro Sound, AI Sound Boost, 210W RMS, até 34h de Bateria, Bass Boost, IP68, Auracast e USB-C Lossless - Preta (MLB53924359)
 - reserva: [MLB-MICROPHONES] Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller (MLB53871179)
-- reserva: [MLB-MICROPHONES] Microfone Hollyland Lark M2 Combo Usb-c, Lightning E Câmera Preto (MLB34016199)
+- reserva: [MLB-MICROPHONES] Kit 2 Microfones Profissional Duplo Dinâmico Karaoke Igreja Palestras Com Fio Micgeek (MLB53175979)
 - prioridade baixa: [MLB-STRING_INSTRUMENT_STRINGS] Encordoamento Violão Nylon Médio Giannini Canário 5 Jogos (MLB29382305) - encerrada: frente encerrada: piso de preco alto
 
 ## Joias e Relógios (MLB3937)
@@ -175,19 +174,18 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-MANUAL_SCREWDRIVERS] Jogo Chave de Fenda e Philips Profissional Imantado 12 Peças (MLB27398239)
 - reserva: [MLB-WRISTWATCHES] Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy (MLB76561818)
 - reserva: [MLB-JEWELRY_STANDS_AND_CASES] Porta Joias 3 Camadas Couro Caixa De Jóias Feminina Cor Verde (MLB65974554)
-- reserva: [MLB-WRISTWATCHES] Kit Relógio Colar e Brincos Ponto De Luz Dourado e Prateado Feminino Luxo Saint Germain 28mm (MLB54552549)
 
 ## Livros, Revistas e Comics (MLB1196)
 - **sugerido**: [MLB-BOOKS] Devocional Oi Deus, Sou Eu de Novo! | Deive Leonardo | Volume 2 (MLB79127064)
 - **sugerido**: [MLB-BOOKS] A psicologia financeira - Housel, Morgan - Harper Business - Capa Mole (MLB19320442)
-- reserva: [MLB-SCHOOL_AND_OFFICE_PAPERS] KIT 10 Resmas - Papel Sulfite A4 Report 500 Folhas Branco (MLB11286621)
 - reserva: [MLB-MAGAZINES] Revista Físico Dark News Revistas [revistas] Dark Lab De Brasil (MLB72129598)
+- reserva: [MLB-SCHOOL_AND_OFFICE_PAPERS] KIT 10 Resmas - Papel Sulfite A4 Report 500 Folhas Branco (MLB11286621)
 - reserva: [MLB-BOOKS] Livro 365 Hábitos Simples E Poderosos Paulo Houch (MLB41503075)
 
 ## Música, Filmes e Seriados (MLB1168)
 - prioridade baixa: [MLB-MUSIC_ALBUMS] Plastico Vinil Lp 200 - 100 Externos 0.15 + 100 Interno (MLB57357830) - encerrada: frente encerrada: desconto maximo 5%
-- prioridade baixa: [MLB-MUSIC_ALBUMS] Lp Vinil Novos Baianos Acabou Chorare 180g Edição Limitada (MLB23044258) - encerrada: frente encerrada: desconto maximo 5%
 - prioridade baixa: [MLB-MUSIC_ALBUMS] Plásticos de Proteção Para Discos Vinil 200 Peças Discotech LPs Nacionais (MLB31036316) - encerrada: frente encerrada: desconto maximo 5%
+- prioridade baixa: [MLB-MUSIC_ALBUMS] Lp Vinil Novos Baianos Acabou Chorare 180g Edição Limitada (MLB23044258) - encerrada: frente encerrada: desconto maximo 5%
 
 ## Saúde (MLB264586)
 - **sugerido**: [MLB-SUPPLEMENTS] Growth Supplements Creatina Monohidratada 100% Pura Pó 250g (MLB19603205)
@@ -200,14 +198,15 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-PERSONAL_LUBRICANTS_AND_GELS] Gel Lubrificante Íntimo 2 em 1 K-Med Frasco 203g (MLB19864077)
 - **sugerido**: [MLB-PERSONAL_LUBRICANTS_AND_GELS] Gel Lubrificante Íntimo 100g K-med Base D'água Conforto Amor Sabor Neutro (MLB24857664)
 - reserva: [MLB-CIGARETTE_PAPERS] Kit 2 Caixas Seda Zomo Brown Natural Perfect King Size (MLB24140907)
-- reserva: [MLB-PERSONAL_LUBRICANTS_AND_GELS] Gel Para Sexo Anal Hot Flowers Lis-in Dessensibilizante Extra Forte (MLB20812875)
 - reserva: [MLB-HOOKAH_CHARCOALS] Carvão de coco Zomo hexagonal 1kg (MLB27201541)
+- reserva: [MLB-CANDLES] Kit 12 Velas 7 Dias Coloridas Votiva 260g Parafina Atacado Sem Fragrância (MLB54854859)
 
 ## Bloqueados pelo passo 0 (nao divulgar sem revisar)
 - [MLB-NON_PRESCRIPTION_PET_ANTIPARASITICS] Bravecto Cães 20-40kg 1000mg 1 Comp. Mastigável Msd Azul (MLB15982844) - categoria Animais - dominio MLB-NON_PRESCRIPTION_PET_ANTIPARASITICS
 - [MLB-VIDEO_GAME_PREPAID_CARDS] Sony PlayStation Store Gift Card R$ 150 (Digital) (MLB50196682) - categoria Games - dominio MLB-VIDEO_GAME_PREPAID_CARDS
 - [MLB-VIDEO_GAME_PREPAID_CARDS] Razer Gold Digital R$ 30 (digital) (MLB51757399) - categoria Games - dominio MLB-VIDEO_GAME_PREPAID_CARDS
+- [MLB-VIDEO_GAME_PREPAID_CARDS] Nintendo Gift Card eShop R$ 50 (Digital) (MLB32333269) - categoria Games - dominio MLB-VIDEO_GAME_PREPAID_CARDS
 - [MLB-SYRINGES] Seringa Insulina 1ml Agulha Fina 6x0,25mm Venper Kit 10un (MLB79477180) - categoria Indústria e Comércio - dominio MLB-SYRINGES
 - [MLB-VIDEO_GAME_PREPAID_CARDS] Xbox Cartão Presente R$ 100 Gift card (Digital) (MLB50860259) - categoria Informática - dominio MLB-VIDEO_GAME_PREPAID_CARDS
 
-_131 produtos analisados, 5 bloqueados._
+_130 produtos analisados, 6 bloqueados._
