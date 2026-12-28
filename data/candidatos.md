@@ -1,4 +1,4 @@
-# Candidatos ML - 27/12/2026
+# Candidatos ML - 28/12/2026
 
 _Somente sugestoes. Validar passo 0, preco, frete, reputacao e foto na pagina do anuncio._
 _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas ficam em prioridade baixa._
@@ -21,18 +21,18 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - ps5
 
 ## Agro (MLB271599)
-- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - **sugerido**: [MLB-ELECTRIC_DRILLS] Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo (MLB30144703)
-- reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão WAP WL 1820 com Stop Total, Jato Leque e Concentrado (MLB29011598)
+- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora De Alta Pressão Kärcher Prática Black 1500 Psi 1400w 300l/h Com Aplicador De Detergente E Lança Regulável (MLB47944518)
 - reserva: [MLB-POWER_GRINDERS] Esmerilhadeira Angular 115mm BLACK+DECKER 12.000RPM G650 650W (MLB13626400)
+- reserva: [MLB-GARDEN_SPRAYERS] Pulverizador Elétrico Costal Brudden SS20B 20L Cor Amarelo Com Bateria Recarregável 12V (MLB22575827)
 
 ## Alimentos e Bebidas (MLB1403)
 - **sugerido**: [MLB-WHISKEYS] Whisky Old Parr 12 anos 1L (MLB17384401)
-- **sugerido**: [MLB-GROUND_AND_WHOLE_BEANS_COFFEE] Café União Tradicional Pouch 500g (MLB34178051)
+- **sugerido**: [MLB-COOKING_OILS] Azeite De Oliva Extra Virgem Andorinha 500ml Original (MLB18405804)
 - reserva: [MLB-COOKING_OILS] Azeite de Oliva Extra Virgem O-live & Co 450ml (MLB26643973)
-- reserva: [MLB-PANETTONES] Chocottone Bauducco Com Gotas De Chocolate 400g (MLB56690693)
 - reserva: [MLB-CANDIES] Trident Chiclete Sabor Herbal Sem Açucar 21 unidades de 8g (MLB19533702)
+- reserva: [MLB-PANETTONES] Chocottone Bauducco Com Gotas De Chocolate 400g (MLB56690693)
 
 ## Animais (MLB1071)
 - **sugerido**: [MLB-DOG_POTTY_PADS] Tapete Higiênico para Cachorro 50 Unidades 60x55cm com Gel Absorvente Fralda Manta Pet Cão Com Fitas Adesivas Anti Odor Atrativo Canino borda absorvente (MLB28131416)
@@ -58,14 +58,14 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-WET_BABY_WIPES] Huggies Lenços Umedecidos Higiene Superior Limpam 2x Mais 48 Un (MLB17775080)
 - **sugerido**: [MLB-DISPOSABLE_BABY_DIAPERS] Fralda Pampers Pants Ajuste Total Tamanho XG, 82 Un (MLB69621632)
 - reserva: [MLB-KITCHEN_PAPER_TOWELS] Papel Toalha Absoluto Multiuso 360 Folhas Com 3 Unidades (MLB42818400)
+- reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Huggies Fralda Descartável Máxima Proteção XG - 16 Un (MLB17335831)
 - reserva: [MLB-HYGIENIC_WET_WIPES] Lenços Umedecidos Huggies Rosto E Corpo 4 pcts - 192 Un (MLB18392841)
-- reserva: [MLB-DISPOSABLE_BABY_DIAPERS] Fraldas Pom Pom Protek M x 48 unidades (MLB18715369)
 
 ## Beleza e Cuidado Pessoal (MLB1246)
 - **sugerido**: [MLB-FACIAL_SKIN_CARE_PRODUCTS] Creme Multirreparador Pele Sensível Cicaplast Baume B5+ La Roche-Posay 40ml (MLB24326256)
-- **sugerido**: [MLB-TOILET_PAPERS] Papel Higiênico Neve Supreme Folha Tripla, Kit Com 24 Rolos (MLB16084358)
-- reserva: [MLB-SODIUM_BICARBONATE] Percarbonato De Sódio 100% Puro | Sem Cloro, Tira Manchas e Branqueador 1kg (MLB58661685)
+- **sugerido**: [MLB-SODIUM_BICARBONATE] Percarbonato De Sódio 100% Puro | Sem Cloro, Tira Manchas e Branqueador 1kg (MLB58661685)
 - reserva: [MLB-TOILET_PAPERS] Papel Higiênico Folha Dupla 30m L24p22 Personal (MLB66452309)
+- reserva: [MLB-TOILET_PAPERS] Papel Higiênico Neve Supreme Folha Tripla, Kit Com 24 Rolos (MLB16084358)
 - reserva: [MLB-HAIR_TREATMENTS] Máscara De Equilibrio Do Ph Amend Essencial Acidificante (MLB42456000)
 
 ## Brinquedos e Hobbies (MLB1132)
@@ -105,14 +105,14 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-POWER_STRIPS] Régua Extensão Elétrica 6 Tomadas Filtro Linha 10a Cabo 2 Metros (MLB48482467)
 - reserva: [MLB-POWER_STRIPS] Extensão Elétrica 5 Metros Preta Filtro De Linha 3 Tomadas Energia Bivolt Tripolar Compacta Bestcon (MLB59099596)
 - reserva: [MLB-POWER_STRIPS] Extensão Elétrica 3 Metros com 3 Tomada Bivolt Branco Bestcon (MLB61671883)
-- reserva: [MLB-LATEX_ENAMEL_AND_ACRYLIC_PAINTS] Tinta Acrílica Coral Branco-gelo 18L Fosco Antimofo Interior (MLB27915414)
+- reserva: [MLB-VOLTAGE_CONVERTERS] Transformador 5000va De 110 Para 220 E 220v Para 110v Bivolt 12000 Btus Conversor Voltagem 5kva Energia Ar Condicionado Impressoras Brother Microondas Máquina Costura Geladeira Lavar Roupas 127v 127 (MLB27074522)
 
 ## Eletrodomésticos (MLB5726)
 - **sugerido**: [MLB-FANS] Ventilador De Mesa 30cm Super Power 60w Preto 127v 6 Pás (MLB18932156)
-- **sugerido**: [MLB-BLENDERS] Liquidificador Turbo Power Mondial 550W - L-99 FB (MLB15578948)
+- **sugerido**: [MLB-PORTABLE_EVAPORATIVE_AIR_COOLERS] Climatizador De Ar Ventisol Clin 16 5 Em 1 130w Com Gelo Reservatório 16l Filtro Colmeia Cinza/branco (MLB26208174)
 - reserva: [MLB-WATER_PURIFIER_FILTERS_REPLACEMENTS] Kit 2 Refil De Água Acqua Pure Electrolux Pe12a Pe12b Pe12g Pc01x, Cor Cinza (MLB27080589)
+- reserva: [MLB-BLENDERS] Liquidificador Turbo Power Mondial 550W - L-99 FB (MLB15578948)
 - reserva: [MLB-FANS] Ventilador de Mesa 40cm Super Power Mondial Preto - VSP-40-B (MLB18623660)
-- reserva: [MLB-VACUUM_AND_STEAM_CLEANERS] Aspirador Pó E Água Soprador Wap Gtw 10 Maré 1400w Cor Cinza (MLB21672188)
 
 ## Eletrônicos, Áudio e Vídeo (MLB1000)
 - **sugerido**: [MLB-HEADPHONES] Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Chamadas Claras Personalização de Som via App Cor Preto (MLB24028629)
@@ -124,15 +124,15 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 ## Esportes e Fitness (MLB1276)
 - **sugerido**: [MLB-SUPPLEMENTS] Growth Supplements Creatina Monohidratada 100% Pura Pó 250g (MLB19603205)
 - **sugerido**: [MLB-SUPPLEMENTS] Creatina Monohidratada 1kg 100% Pura - Dark Lab (MLB25929487)
+- reserva: [MLB-SUPPLEMENTS] Whey Protein Growth Concentrado 1kg Sabor Baunilha (MLB18953093)
 - reserva: [MLB-SUPPLEMENTS] Whey Protein Concentrado 1kg Morango Dark Lab (MLB40182325)
 - reserva: [MLB-SUPPLEMENTS] Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg (MLB18725403)
-- reserva: [MLB-SUPPLEMENTS] Proteína Max Titanium Whey Pro Concetrado em pó sabor Morango x 1kg (MLB6087971)
 
 ## Ferramentas (MLB263532)
-- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Kärcher Compacta 1.500 PSI 1400W 300L/h com Aplicador de Detergente e Lança Regulável (MLB25371983)
 - **sugerido**: [MLB-ELECTRIC_SCREWDRIVERS_AND_IMPACT_WRENCHES] Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessórios E Maleta TB-21PZW The Black Tools (MLB60012839)
-- reserva: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V (MLB53768796)
+- **sugerido**: [MLB-ELECTRIC_PRESSURE_WASHERS] Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V (MLB53768796)
 - reserva: [MLB-ELECTRIC_DRILLS] Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Baterias Com Maleta 60Hz Amarelo (MLB30144703)
+- reserva: [MLB-ELECTRIC_BLOWERS] Mini Ventilador Soprador Ar Potente Turbo 130000rpm Assoprador Elétrico Sem Fio Recarregável USB-C 3 Níveis Jato Forte Portátil Multiuso Limpeza Teclado Carro Acende Churrasqueira Davely (MLB69649128)
 - reserva: [MLB-ELECTRIC_SCREWDRIVERS_AND_IMPACT_WRENCHES] Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico (MLB74159344)
 
 ## Festas e Lembrancinhas (MLB12404)
@@ -140,7 +140,7 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-DRINKING_GLASSES] Kit 24 Copos Long Drink Vidro 300ml FMsp Oca Nadir Figueiredo (MLB22666471)
 - reserva: [MLB-BALLOONS] 5 UnidadesBubbIe 24 PoIegadas 60cm Transparente Top! Liso (MLB22500854)
 - reserva: [MLB-FLATWARE_KITS] Faqueiro Tramontina Búzios cem Aço Inox com Detalhe 24 Peças (MLB29913761)
-- reserva: [MLB-BALLOONS] 50 Un BaIão Bubble 24 Polegadas 60cm Transparente Color Company Balão De Festa Grande Bolha Cha Revelacao Balao Formatura Para Festa E Casamento (MLB24171311)
+- reserva: [MLB-BALLOONS] Balão Bubble Bobo 24 Polegadas Transparente 50un Balão De Festa Balao Grande Transparente Balão Cha Revelacao Balao De Formatura Balao Para Pendurar Redfin Balao Para Festa E Casamento Redfin (MLB67473757)
 
 ## Games (MLB1144)
 - **sugerido**: [MLB-GAMEPADS_AND_JOYSTICKS] Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth Celular Headset Sem Fio Com P2 Marca Redfin (MLB39960346)
@@ -172,13 +172,13 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-WRISTWATCHES] Relógio de pulso Casio GA-2100 com corria de resina cor vermelho - fondo bordô (MLB17822924)
 - **sugerido**: [MLB-MANUAL_SCREWDRIVERS] Jogo Chave de Fenda e Philips Profissional Imantado 12 Peças (MLB27398239)
 - reserva: [MLB-WRISTWATCHES] Relógio De Pulso Feminino Kit Folheado A Ouro 18k Kit Presente Semi Jóia Luxuosa Qualidade Marca Popsy (MLB76561818)
-- reserva: [MLB-WRISTWATCHES] Relógio Technos Masculino 2115MYK/1P 45 Milímetros Prata Todo em Aço Inoxidável com Calendário e Prova D´Agua 50m (MLB39249300)
+- reserva: [MLB-JEWELRY_STANDS_AND_CASES] Caixa Acrílico Porta Joias 3 Gavetas Luxo Expositor Viagem Cor Bege (MLB45299011)
 
 ## Livros, Revistas e Comics (MLB1196)
 - **sugerido**: [MLB-BOOKS] Devocional Oi Deus, Sou Eu de Novo! | Deive Leonardo | Volume 2 (MLB79127064)
 - **sugerido**: [MLB-BOOKS] A psicologia financeira - Housel, Morgan - Harper Business - Capa Mole (MLB19320442)
-- reserva: [MLB-MAGAZINES] Revista Físico Dark News Revistas [revistas] Dark Lab De Brasil (MLB72129598)
 - reserva: [MLB-BOOKS] Livro 365 Hábitos Simples E Poderosos Paulo Houch (MLB41503075)
+- reserva: [MLB-MAGAZINES] Revista Físico Dark News Revistas [revistas] Dark Lab De Brasil (MLB72129598)
 - reserva: [MLB-SCHOOL_AND_OFFICE_PAPERS] KIT 10 Resmas - Papel Sulfite A4 Report 500 Folhas Branco (MLB11286621)
 
 ## Música, Filmes e Seriados (MLB1168)
@@ -190,8 +190,8 @@ _Teto de 2 sugestoes por categoria; 'novo' vem antes de 'repetido'; saturadas fi
 - **sugerido**: [MLB-SUPPLEMENTS] Growth Supplements Creatina Monohidratada 100% Pura Pó 250g (MLB19603205)
 - **sugerido**: [MLB-SUPPLEMENTS] Creatina Monohidratada 1kg 100% Pura - Dark Lab (MLB25929487)
 - reserva: [MLB-SUPPLEMENTS] Creatina Monohidratada 500g 100% Pura - Soldiers Nutrition (MLB18725308)
-- reserva: [MLB-SUPPLEMENTS] Whey Protein Concentrado 1kg Morango Dark Lab (MLB40182325)
-- reserva: [MLB-SUPPLEMENTS] Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg (MLB18725403)
+- reserva: [MLB-SUPPLEMENTS] Whey Protein Growth Concentrado 1kg Sabor Baunilha (MLB18953093)
+- reserva: [MLB-PORTABLE_EVAPORATIVE_AIR_COOLERS] Climatizador De Ar Ventisol Clin 16 5 Em 1 130w Com Gelo Reservatório 16l Filtro Colmeia Cinza/branco (MLB26208174)
 
 ## Mais Categorias (MLB1953)
 - **sugerido**: [MLB-PERSONAL_LUBRICANTS_AND_GELS] Gel Lubrificante Íntimo 2 em 1 K-Med Frasco 203g (MLB19864077)
